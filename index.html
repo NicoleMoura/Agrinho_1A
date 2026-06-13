@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terras do Centro | Agricultura Familiar e Inovação no Paraná</title>
+    <meta name="description" content="Conectando a tradição da agricultura familiar na Região Central do Paraná à inovação tecnológica, sustentabilidade e mercados de alto valor.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome para Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Barra de Acessibilidade Superior -->
+    <div class="accessibility-bar" role="complementary" aria-label="Ferramentas de Acessibilidade">
+        <div class="container accessibility-container">
+            <span class="accessibility-text">Acessibilidade:</span>
+            <div class="accessibility-buttons">
+                <button id="btn-font-decrease" title="Diminuir Fonte" aria-label="Diminuir tamanho da fonte">A-</button>
+                <button id="btn-font-increase" title="Aumentar Fonte" aria-label="Aumentar tamanho da fonte">A+</button>
+                <button id="btn-contrast" title="Alternar Alto Contraste" aria-label="Alternar modo de alto contraste"><i class="fa-solid fa-circle-half-stroke"></i> Alto Contraste</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="#" class="logo" aria-label="Terras do Centro Home">
+                <i class="fa-solid fa-seedling logo-icon"></i>
+                <span>Terras do <strong class="text-accent">Centro</strong></span>
+            </a>
+            <nav class="main-nav" aria-label="Navegação Principal">
+                <ul class="nav-list">
+                    <li><a href="#sobre" class="nav-link">Sobre Nós</a></li>
+                    <li><a href="#impacto" class="nav-link">Impacto e Inovação</a></li>
+                    <li><a href="#depoimentos" class="nav-link">Histórias de Sucesso</a></li>
+                    <li><a href="#faq" class="nav-link">Perguntas Frequentes</a></li>
+                </ul>
+            </nav>
+            <div class="header-cta">
+                <a href="#contato" class="btn btn-secondary">Una-se à Rede</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="badge">Sustentabilidade e Desenvolvimento Rural</span>
+                    <h1>A Força da Nossa Terra, o Futuro da Nossa Região.</h1>
+                    <p>Fortalecendo a agricultura familiar na Região Central do Paraná através de tecnologia sustentável, cooperação estratégica e conexões diretas de mercado.</p>
+                    <div class="hero-actions">
+                        <a href="#contato" class="btn btn-primary">Fazer Parte da Iniciativa</a>
+                        <a href="#impacto" class="btn btn-outline"><i class="fa-solid fa-circle-play"></i> Conhecer Impacto</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-placeholder">
+                        <i class="fa-solid fa-tractor main-hero-icon"></i>
+                        <span class="hero-image-caption">Central do Paraná: Solo fértil, comunidade forte.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Sobre -->
+        <section id="sobre" class="about-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>Raízes Fortes, Visão de Futuro</h2>
+                    <p class="section-subtitle">Conectando pequenos produtores, cooperativas, pesquisadores e o mercado consumidor em uma teia indestrutível de progresso regional.</p>
+                </div>
+                <div class="grid grid-3">
+                    <div class="card face-card">
+                        <div class="card-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
+                        <h3>Para Agricultores</h3>
+                        <p>Acesso a capacitação técnica, assessoria para crédito rural e inserção em canais de venda direta com maior rentabilidade.</p>
+                    </div>
+                    <div class="card face-card">
+                        <div class="card-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <h3>Para Estudantes e Pesquisadores</h3>
+                        <p>Campo vivo para estudos práticos em agroecologia, sucessão familiar, manejo de solo e tecnologias de cultivo adaptadas.</p>
+                    </div>
+                    <div class="card face-card">
+                        <div class="card-icon"><i class="fa-solid fa-building-wheat"></i></div>
+                        <h3>Para Cooperativas e Órgãos</h3>
+                        <p>Fortalecimento de cadeias produtivas locais, fomento ao cooperativismo e governança territorial eficiente.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Impacto com Carrossel Dinâmico -->
+        <section id="impacto" class="impact-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Inovação que Gera Resultados</h2>
+                    <p class="section-subtitle">Nossos pilares de atuação transformam a realidade técnica e econômica da Região Central do Paraná.</p>
+                </div>
+                
+                <!-- Container do Carrossel (Injetado via JS) -->
+                <div id="carousel-dynamic-container" class="carousel-wrapper"></div>
+            </div>
+        </section>
+
+        <!-- Seção Depoimentos / Prova Social -->
+        <section id="depoimentos" class="testimonials-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>Vozes do Nosso Campo</h2>
+                    <p class="section-subtitle">Quem vive a transformação na prática valida o poder da nossa união territorial.</p>
+                </div>
+                <div class="grid grid-2">
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"Com o apoio técnico e a rede de comercialização, conseguimos triplicar a produção de orgânicos e manter meus dois filhos trabalhando conosco na propriedade."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar"><i class="fa-solid fa-user-wheat"></i></div>
+                            <div>
+                                <h4>Valdir Schmidt</h4>
+                                <span class="author-meta">Produtor Rural - Pitanga, PR</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"A integração entre a pesquisa acadêmica e a realidade dos agricultores locais gerou soluções práticas de manejo que reduziram custos e preservaram as nascentes."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar"><i class="fa-solid fa-user-graduate"></i></div>
+                            <div>
+                                <h4>Dra. Elaine Souza</h4>
+                                <span class="author-meta">Pesquisadora em Agronomia - Campo Mourão, PR</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção FAQ / Acordeão Dinâmico -->
+        <section id="faq" class="faq-section">
+            <div class="container compact-container">
+                <div class="section-header text-center">
+                    <h2>Dúvidas Frequentes</h2>
+                    <p class="section-subtitle">Esclarecimentos rápidos sobre o funcionamento da nossa plataforma e rede de apoio.</p>
+                </div>
+                
+                <!-- Container do FAQ Acordeão (Injetado via JS) -->
+                <div id="accordion-dynamic-container" class="accordion-wrapper"></div>
+            </div>
+        </section>
+
+        <!-- Seção Contato / Conversão -->
+        <section id="contato" class="contact-section">
+            <div class="container contact-container-layout">
+                <div class="contact-info-side">
+                    <h2>Vamos cultivar essa transformação juntos?</h2>
+                    <p>Seja você um agricultor buscando mercado, um pesquisador com projetos inovadores ou uma cooperativa buscando expansão, temos um lugar para você.</p>
+                    <div class="contact-meta-items">
+                        <div class="meta-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>contato@terrasdocentro.com.br</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Região Central — Paraná, Brasil</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-side">
+                    <form id="lead-form" class="cta-form" action="#" method="POST">
+                        <div class="form-group">
+                            <label for="form-name">Nome Completo</label>
+                            <input type="text" id="form-name" name="name" placeholder="Ex: João Silva" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-email">E-mail Profissional</label>
+                            <input type="email" id="form-email" name="email" placeholder="Ex: joao@exemplo.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-profile">Seu Perfil Principal</label>
+                            <select id="form-profile" name="profile" required>
+                                <option value="" disabled selected>Selecione seu perfil...</option>
+                                <option value="agricultor">Produtor / Agricultor Familiar</option>
+                                <option value="estudante_pesquisador">Estudante / Pesquisador</option>
+                                <option value="cooperativa_orgao">Cooperativa / Órgão Público</option>
+                                <option value="consumidor_parceiro">Consumidor / Parceiro Comercial</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Solicitar Ingresso na Rede</button>
+                    </form>
+                    <div id="form-success-msg" class="success-alert" style="display: none;" role="alert">
+                        <i class="fa-solid fa-circle-check"></i> Cadastro realizado! Nossa equipe territorial entrará em contato em breve.
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 Terras do Centro. Desenvolvimento Rural Sustentável na Região Central do Paraná.</p>
+            <p>Focado em Metas ODS da ONU: Fome Zero, Trabalho Decente e Ação Contra a Mudança Global do Clima.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
